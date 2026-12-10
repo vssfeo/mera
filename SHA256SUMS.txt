@@ -1,0 +1,4 @@
+dbb3849c7da16aa3ce50d042eb9d144ba0b3d1a33f8ffb96c665a7335a534af3  MERA Studio_1.0.0_amd64.deb
+94fb4de16a35f1f0265aa527cf19652fce316a3f56144fd8a8698fcbdf1e1099  MERA Studio_1.0.0_x64-setup.exe
+084a33c95273213542d53e0b655c1582ba490fbe7aa52ef6d05678958d04b9d6  mera-rtk-linux-x86_64
+30ddecb9d254f24abaca29d914ddfdbddcf15238279b6af5f0498c620a2a4af9  mera-rtk.exe

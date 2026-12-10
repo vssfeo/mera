@@ -8,10 +8,13 @@
 
 ## Интерфейс программы
 
-### 1. Кинематика PPK / GNSS DAW (мультитрековый инспектор спутников)
+### 1. Кинематика PPK / GNSS DAW (мультитрек, карта OpenStreetMap и таблица результатов)
 ![MERA Studio — Кинематика PPK](docs/screenshots/mera-studio-ppk.png)
 
-### 2. 3D уравнивание геодезической сети, тест Баарды и отчётность ГОСТ
+### 2. Полноразмерный Skyplot и интерактивный анализ качества по эпохам
+![MERA Studio — Skyplot и результаты](docs/screenshots/mera-studio-skyplot.png)
+
+### 3. 3D уравнивание геодезической сети, тест Баарды и отчётность ГОСТ
 ![MERA Studio — Уравнивание сети](docs/screenshots/mera-studio-network.png)
 
 ---
@@ -22,9 +25,9 @@
 
 | Платформа | Файл | Размер | Примечание |
 | :--- | :--- | :---: | :--- |
-| **Windows 10/11 (x64)** | [`MERA.Studio_1.0.0_x64-setup.exe`](https://github.com/vssfeo/mera/releases/download/v1.0.0/MERA.Studio_1.0.0_x64-setup.exe) | 5.8 МБ | Установщик NSIS, встроенный автономный `mera-rtk.exe` (ноль внешних DLL) |
+| **Windows 10/11 (x64)** | [`MERA.Studio_1.0.0_x64-setup.exe`](https://github.com/vssfeo/mera/releases/download/v1.0.0/MERA.Studio_1.0.0_x64-setup.exe) | 5.6 МБ | Установщик NSIS, встроенный автономный `mera-rtk.exe` (ноль внешних DLL) |
 | **Windows 10/11 (CLI)** | [`mera-rtk.exe`](https://github.com/vssfeo/mera/releases/download/v1.0.0/mera-rtk.exe) | 4.7 МБ | Консольный движок (OpenMP, только системные `KERNEL32.dll` + `msvcrt.dll`) |
-| **Linux Ubuntu/Debian (x64)** | [`MERA.Studio_1.0.0_amd64.deb`](https://github.com/vssfeo/mera/releases/download/v1.0.0/MERA.Studio_1.0.0_amd64.deb) | 4.5 МБ | Установка через `sudo apt install ./MERA.Studio_1.0.0_amd64.deb` |
+| **Linux Ubuntu/Debian (x64)** | [`MERA.Studio_1.0.0_amd64.deb`](https://github.com/vssfeo/mera/releases/download/v1.0.0/MERA.Studio_1.0.0_amd64.deb) | 4.3 МБ | Установка через `sudo apt install ./MERA.Studio_1.0.0_amd64.deb` |
 | **Linux (CLI)** | [`mera-rtk-linux-x86_64`](https://github.com/vssfeo/mera/releases/download/v1.0.0/mera-rtk-linux-x86_64) | 1.6 МБ | Портативный консольный движок |
 
 ---
