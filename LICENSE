@@ -1,0 +1,59 @@
+MERA Studio & mera-rtk — Binary Freeware License
+Copyright (c) 2026 vssfeo. All rights reserved.
+
+---
+
+РУССКАЯ ВЕРСИЯ
+
+Данная лицензия распространяется на готовые исполняемые сборки MERA Studio
+и консольный движок mera-rtk (далее — «ПО»), публикуемые в репозитории
+https://github.com/vssfeo/mera. Исходный код ПО является закрытым и не
+передаётся в общественное достояние.
+
+1. Разрешённое использование
+   - Бесплатное использование ПО в личных, научных, учебных и производственных
+     (включая коммерческие геодезические работы) целях без ограничений по сроку.
+   - Вызов консольного движка `mera-rtk` из сторонних скриптов, плагинов и ПО
+     как внешнего исполняемого инструмента при условии сохранения указания
+     авторства («MERA Studio / mera-rtk, https://github.com/vssfeo/mera»).
+
+2. Ограничения
+   - Запрещается декомпиляция, дизассемблирование, модификация бинарных файлов
+     и распространение ПО под другим названием или в составе платных продуктов
+     без письменного согласия правообладателя.
+   - При перераспространении дистрибутивов необходимо сохранять оригинальный
+     файл LICENSE и контрольные суммы SHA256SUMS.txt без изменений.
+
+3. Отказ от гарантий
+   ПО предоставляется «КАК ЕСТЬ» («AS IS»), без каких-либо явных или
+   подразумеваемых гарантий. Правообладатель не несёт ответственности за
+   результаты полевых измерений, геодезических расчётов и любые убытки,
+   возникшие в результате использования ПО.
+
+---
+
+ENGLISH VERSION
+
+This license governs the prebuilt binary releases of MERA Studio and the
+`mera-rtk` CLI engine (the "Software") distributed via
+https://github.com/vssfeo/mera. Source code remains proprietary (All Rights
+Reserved).
+
+1. Permitted Use
+   - Free use of the Software for personal, academic, research, and commercial
+     geodetic surveying work.
+   - Invoking the `mera-rtk` CLI executable from third-party scripts, plugins,
+     or external software workflows, provided clear attribution is preserved
+     ("MERA Studio / mera-rtk, https://github.com/vssfeo/mera").
+
+2. Restrictions
+   - You may not reverse-engineer, decompile, modify the binaries, or
+     rebrand/resell the Software as part of a commercial product without prior
+     written permission from the copyright holder.
+   - Redistribution of unmodified installers/binaries must retain this LICENSE
+     file and SHA256SUMS.txt intact.
+
+3. Disclaimer of Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+   DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
